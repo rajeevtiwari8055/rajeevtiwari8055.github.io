@@ -2,7 +2,7 @@
 
 <!-- 🔥 REPOSITORY ACTIVITY -->
 ![Security Verified](https://img.shields.io/badge/Security-Verified-006400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)
-![Last Commit](https://img.shields.io/github/last-commit/rajeevtiwari8055/rajeevtiwari8055.github.io?style=for-the-badge&logo=git&label=Last%20Commit&color=ff1493&labelColor=000000)
+![Last Commit](https://img.shields.io/github/last-commit/rajeevtiwari8055/rajeevtiwari055.github.io?style=for-the-badge&logo=git&label=Last%20Commit&color=ff1493&labelColor=000000)
 
 ---
 
